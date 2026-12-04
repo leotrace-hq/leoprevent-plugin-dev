@@ -1,0 +1,5 @@
+{
+  "name": "leoprevent-dev",
+  "version": "0.2.54-dev.b3cb593",
+  "description": "LeoPrevent commands. Reviews run through separate shell hooks."
+}

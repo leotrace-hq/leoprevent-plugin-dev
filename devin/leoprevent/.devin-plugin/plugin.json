@@ -1,0 +1,8 @@
+{
+  "name": "leoprevent-dev",
+  "version": "0.2.54-dev.b3cb593",
+  "description": "Reviews Devin CLI changes and sends security findings through its Stop hook.",
+  "author": {
+    "name": "LeoTrace"
+  }
+}
