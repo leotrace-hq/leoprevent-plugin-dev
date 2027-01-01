@@ -1,0 +1,8 @@
+{
+  "name": "leoprevent-dev-auto",
+  "description": "LeoPrevent for people who ran npx leotrace, which adds its three hooks to your own Codex settings. On its own this package reviews nothing. To install by hand, choose the other LeoPrevent plugin.",
+  "version": "0.2.58-dev.42f6429",
+  "author": {
+    "name": "LeoTrace"
+  }
+}
